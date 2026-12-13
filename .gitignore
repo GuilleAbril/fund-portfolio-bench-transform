@@ -1,0 +1,21 @@
+# Datos (muestra local y lo que se genera): nunca en git
+/data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Firebase / secretos
+.firebase/
+firebase-debug*.log
+.env
+*service-account*.json
+
+# Personal
+notas/
+.claude/settings.local.json
+.DS_Store
+Thumbs.db

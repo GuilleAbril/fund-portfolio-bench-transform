@@ -1,0 +1,37 @@
+[project]
+name = "fund-portfolio-bench-transform"
+version = "0.1.0"
+description = "Transformaciones de los datos de fondos de Fund Portfolio Bench"
+requires-python = ">=3.12"
+dependencies = [
+    "polars>=1.40",
+    "deltalake>=1.6",
+    "openpyxl>=3.1.5",
+]
+
+[project.scripts]
+fpb-transform = "fpb_transform.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0",
+    "ruff>=0.15",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fpb_transform"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
