@@ -69,4 +69,12 @@ Si cambia este formato, hay que cambiar también `web/src/data/store.ts` en el f
 
 ## Publicar los datos
 
-Pendiente de configurar: ver `CLAUDE.md`, *Estado*.
+Requisito: `npm install -g firebase-tools` y `firebase login`. En PowerShell, desde la raíz:
+
+```powershell
+uv run fpb-transform web --data ../fund-portfolio-bench-data
+firebase deploy --only hosting --public (Resolve-Path ../fund-portfolio-bench-data/web).Path
+```
+
+Los ficheros publicados los puede descargar cualquiera. Sin `--public` da error, para no
+publicar la muestra por descuido.

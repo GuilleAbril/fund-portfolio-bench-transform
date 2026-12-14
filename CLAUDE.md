@@ -30,11 +30,12 @@ tests/              Datos sintéticos
 - En Windows, el antivirus o el editor bloquean unos segundos las carpetas recién escritas: por
   eso `_rename` reintenta.
 
-## Estado (2026-12-13)
+## Estado (2026-12-14)
 
 - [x] Proceso `web`, comprobado fila a fila contra la Delta completa (3.346 fondos).
-- [ ] Publicar `web/` en el sitio de datos de Firebase (`fund-portfolio-bench-datos`), a mano
-      desde el PC. Falta `firebase.json`: CORS solo para la web, `version.json` sin caché y
-      `<v>/**` con caché larga. El sitio existe, con un contenido de prueba.
+- [x] `firebase.json` del sitio de datos (`fund-portfolio-bench-datos`): CORS solo para la web,
+      `version.json` sin caché y `<v>/**` una semana (las cabeceras también van en los 404).
+- [ ] Publicar los datos (README, *Publicar los datos*), a mano desde el PC. Antes, el usuario debe
+      confirmar que la fuente permite difundir las series. El sitio tiene un contenido de prueba.
 - [ ] Métricas de todos los fondos (rankings, filtros), cada dos semanas o cada mes: idea, sin
       empezar. Solo si el usuario lo pide.
