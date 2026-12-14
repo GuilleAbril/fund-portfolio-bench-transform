@@ -35,7 +35,7 @@ tests/              Datos sintéticos
 - [x] Proceso `web`, comprobado fila a fila contra la Delta completa (3.346 fondos).
 - [x] `firebase.json` del sitio de datos (`fund-portfolio-bench-datos`): CORS solo para la web,
       `version.json` sin caché y `<v>/**` una semana (las cabeceras también van en los 404).
-- [ ] Publicar los datos (README, *Publicar los datos*), a mano desde el PC. Antes, el usuario debe
-      confirmar que la fuente permite difundir las series. El sitio tiene un contenido de prueba.
+- [x] Datos publicados (2026-12-14, 3.346 fondos); el usuario confirmó que se pueden difundir.
+      Se actualizan a mano desde el PC: README, *Publicar los datos*.
 - [ ] Métricas de todos los fondos (rankings, filtros), cada dos semanas o cada mes: idea, sin
       empezar. Solo si el usuario lo pide.
