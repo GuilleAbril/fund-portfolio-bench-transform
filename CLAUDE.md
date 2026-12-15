@@ -30,10 +30,11 @@ tests/              Datos sintéticos
 - En Windows, el antivirus o el editor bloquean unos segundos las carpetas recién escritas: por
   eso `_rename` reintenta.
 
-## Estado (2026-12-14)
+## Estado (2026-12-15)
 
 - [x] Proceso `web`, comprobado fila a fila contra la Delta completa (3.346 fondos).
-- [x] `firebase.json` del sitio de datos (`fund-portfolio-bench-datos`): CORS solo para la web,
+- [x] `firebase.json` del sitio de datos (`fund-portfolio-bench-datos`): CORS abierto (`*`) para que
+      la web cargue en `web.app` y en `fundportfoliobench.com` (en uso desde el 2026-12-15),
       `version.json` sin caché y `<v>/**` una semana (las cabeceras también van en los 404).
 - [x] Datos publicados (2026-12-14, 3.346 fondos); el usuario confirmó que se pueden difundir.
       Se actualizan a mano desde el PC: README, *Publicar los datos*.
